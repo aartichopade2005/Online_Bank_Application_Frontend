@@ -1,0 +1,618 @@
+/* for home page */
+
+/* General */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4faff;
+}
+
+.smartbank-wrapper {
+  max-width: 1140px;
+  margin: 25px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Navbar */
+.smart-navbar {
+  background: linear-gradient(
+    to bottom,
+    #d8eaf8,
+    #174a7c 55%,
+    #10365f
+  );
+  padding: 12px 20px;
+  animation: slideDown 0.8s ease;
+}
+
+.bank-brand {
+  color: white !important;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.bank-brand i {
+  background: white;
+  color: #174a7c;
+  padding: 7px 9px;
+  border-radius: 7px;
+  margin-right: 9px;
+}
+
+.smart-navbar .nav-link {
+  color: white !important;
+  font-size: 13px;
+  margin-left: 8px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.smart-navbar .nav-link:hover,
+.smart-navbar .nav-link.active {
+  color: #bce7ff !important;
+}
+
+.smart-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 8px;
+  width: 0;
+  height: 2px;
+  background: #bce7ff;
+  transition: width 0.3s;
+}
+
+.smart-navbar .nav-link:hover::after,
+.smart-navbar .nav-link.active::after {
+  width: calc(100% - 16px);
+}
+
+/* Home Section */
+.home-section {
+  background: #e9f6ff;
+  padding: 35px 25px;
+  min-height: 420px;
+}
+
+.home-left {
+  padding: 25px 15px;
+  animation: slideLeft 1s ease;
+}
+
+.home-left h1 {
+  color: #17466f;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.home-description {
+  color: #526778;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 440px;
+}
+
+.bank-image {
+  height: 150px;
+  max-width: 100%;
+  background: #dceaff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.bank-image i {
+  color: #777b9b;
+  font-size: 75px;
+  animation: floatBank 3s ease-in-out infinite;
+}
+
+.bank-features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+  color: #17466f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bank-features i {
+  color: #2476a8;
+  margin-right: 5px;
+}
+
+/* Login Card */
+.home-right {
+  padding: 10px 5px;
+  animation: slideRight 1s ease;
+}
+
+.home-login-card {
+  background: white;
+  max-width: 400px;
+  margin: auto;
+  padding: 22px 25px;
+  border-radius: 15px;
+  box-shadow: 0 7px 25px rgba(31, 83, 125, 0.09);
+}
+
+.user-icon {
+  text-align: center;
+  color: #593b83;
+  font-size: 28px;
+  margin-bottom: 3px;
+}
+
+.home-login-card h2 {
+  text-align: center;
+  color: #17466f;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.login-description {
+  text-align: center;
+  color: #657582;
+  font-size: 13px;
+  margin: 8px 0 17px;
+}
+
+.home-login-card .form-label {
+  color: #222;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.home-login-card .form-control {
+  height: 40px;
+  border: 1px solid #d5dce1;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.home-login-card .form-control:focus {
+  border-color: #2582bb;
+  box-shadow: 0 0 0 3px rgba(37, 130, 187, 0.12);
+}
+
+.forgot-link {
+  text-align: center;
+  margin: 5px 0 15px;
+}
+
+.forgot-link a {
+  text-decoration: none;
+  color: #2876a8;
+  font-size: 12px;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+.home-login-btn {
+  display: block;
+  text-align: center;
+  margin: auto;
+  width: 100%;
+  height: 37px;
+
+  background: linear-gradient(to right, #1769a5, #2996d2);
+  color: white;
+  padding: 7px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.home-login-btn:hover {
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(23, 105, 165, 0.25);
+}
+
+/* Footer */
+.smart-footer {
+  background: linear-gradient(to right, #123b67, #174b7d);
+  color: white;
+  padding: 17px 15px 8px;
+}
+
+.footer-left h6 {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.footer-left h6 i {
+  color: #b9dfff;
+  margin-right: 5px;
+}
+
+.footer-left p,
+.footer-right p {
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-links {
+  font-size: 11px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 4px;
+}
+
+.footer-links a:hover {
+  color: #b9dfff;
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes slideDown {
+  from {
+    transform: translateY(-25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(-35px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(35px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes floatBank {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .smartbank-wrapper {
+    margin: 15px;
+  }
+
+  .home-left {
+    padding: 15px;
+  }
+
+  .home-right {
+    padding: 20px 10px;
+  }
+
+  .smart-navbar .nav-link {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .smartbank-wrapper {
+    margin: 8px;
+    border-radius: 10px;
+  }
+
+  .home-section {
+    padding: 20px 12px;
+  }
+
+  .home-left h1 {
+    font-size: 22px;
+  }
+
+  .bank-features {
+    justify-content: flex-start;
+  }
+
+  .footer-right {
+    text-align: left;
+    margin-top: 12px;
+  }
+}
+ /* ---------------For Register Page--------------- */
+
+
+
+
+
+
+/* --------for profile page-------- */
+
+
+
+
+
+/* PROFILE PAGE */
+
+/* General */
+.profile-page {
+    max-width: 1140px;
+    margin: 25px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    font-family: Arial, sans-serif;
+}
+
+/* Main Profile Section */
+.profile-container {
+    background: #e9f6ff;
+    padding: 35px 25px;
+    min-height: 420px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Left Profile Card */
+.profile-welcome {
+    width: 32%;
+    min-height: 330px;
+    background: white;
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px rgba(31, 83, 125, 0.09);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    animation: slideLeft 1s ease;
+    transition: 0.3s;
+}
+
+.profile-welcome:hover {
+    transform: translateY(-5px);
+}
+
+/* Profile Image */
+.profile-avatar {
+    width: 130px;
+    height: 130px;
+    background: #dceaff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    animation: floatBank 3s ease-in-out infinite;
+}
+
+.profile-avatar span {
+    font-size: 70px;
+}
+
+.profile-welcome h3 {
+    color: #17466f;
+    font-size: 17px;
+    margin: 5px;
+}
+
+.profile-welcome h2 {
+    color: #17466f;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 3px;
+}
+
+/* Right Profile Details Card */
+.profile-details {
+    flex: 1;
+    min-height: 330px;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px rgba(31, 83, 125, 0.09);
+
+    animation: slideRight 1s ease;
+}
+
+/* Heading */
+.profile-heading {
+    color: #17466f;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.profile-heading span {
+    color: #174a7c;
+    margin-right: 7px;
+}
+
+/* Customer Details */
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.details-column p {
+    display: grid;
+    grid-template-columns: 105px 10px 1fr;
+    align-items: start;
+    gap: 4px;
+
+    color: #526778;
+    font-size: 13px;
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+.details-column strong {
+    color: #17466f;
+    font-weight: bold;
+}
+
+.details-column span {
+    color: #17466f;
+}
+
+/* Profile Buttons */
+.profile-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.profile-buttons button {
+    flex: 1;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Create Account */
+.create-account-btn {
+    background: linear-gradient(to right, #0aaf83, #12bd94);
+}
+
+/* Customer Dashboard */
+.dashboard-btn {
+    background: linear-gradient(to right, #1769a5, #2996d2);
+}
+
+.profile-buttons button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(23, 105, 165, 0.25);
+}
+
+/* Animations */
+@keyframes slideLeft {
+    from {
+        transform: translateX(-35px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideRight {
+    from {
+        transform: translateX(35px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes floatBank {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* Loading */
+.loading-text,
+.error-text {
+    text-align: center;
+    padding: 100px;
+    color: #17466f;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .profile-page {
+        margin: 15px;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        padding: 25px 15px;
+    }
+
+    .profile-welcome {
+        width: 100%;
+    }
+
+    .profile-details {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .profile-page {
+        margin: 8px;
+        border-radius: 10px;
+    }
+
+    .profile-container {
+        padding: 20px 12px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .profile-buttons {
+        flex-direction: column;
+    }
+
+    .profile-details {
+        padding: 22px 15px;
+    }
+}
