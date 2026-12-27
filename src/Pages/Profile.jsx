@@ -2,22 +2,25 @@
 import axios from 'axios';
 import React, { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
+import '../Style/Profile.css';
 
 
 function Profile() {
 
-    const [customer, setCustomer] = useState({
-        id: 0,
-        firstName: "",
-        lastName: "",
-        dateOfBirth: "",
-        gender: "",
-        email: "",
-        contact: "",
-        username: "",
-        address: ""
-    });
-
+  const [customer, setCustomer] = useState({
+    id: 0,
+    firstName: "",
+    lastName: "",
+    dateOfBirth: "",
+    gender: "",
+    email: "",
+    contact: "",
+    username: "",
+    address: "",
+    aadharCardNo: "",
+    panCardNo: "",
+    image: ""
+});
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
 
@@ -26,9 +29,7 @@ function Profile() {
 
     async function getSingleCustomerData() {
         try {
-            const res = await axios.get(
-                `http://localhost:8080/customer/${param.username}/${param.password}`
-            );
+            const res = await axios.get(`http://localhost:8080/customer/${param.customerId}`);
 
             console.log("Customer Data:", res.data);
             setCustomer(res.data);
@@ -41,9 +42,9 @@ function Profile() {
         }
     }
 
-    useEffect(() => {
-        getSingleCustomerData();
-    }, [param.username, param.password]);
+   useEffect(() => {
+    getSingleCustomerData();
+}, [param.customerId]);
 
     if (loading) {
         return <h3 className="loading-text">Loading Profile...</h3>;
@@ -70,10 +71,19 @@ function Profile() {
                 {/* LEFT PROFILE CARD */}
                 <div className="profile-welcome">
 
-                    <div className="profile-avatar">
-                        <span>👩🏻</span>
-                        
-                    </div>
+                   <div className="profile-avatar">
+    {customer.image ? (
+        <img
+            src={customer.image}
+            alt="Customer Profile"
+            onError={(e) => {
+                e.target.style.display = "none";
+            }}
+        />
+    ) : (
+        <i className="bi bi-person-circle"></i>
+    )}
+</div>
 
                     <h3>Welcome,</h3>
 
@@ -118,6 +128,12 @@ function Profile() {
                                 {customer.email}
                             </p>
 
+                              <p>
+                                <strong>PAN Card No.</strong>
+                                <span>:</span>
+                                {customer.panCardNo}
+                            </p>
+
                         </div>
 
                         <div className="details-column">
@@ -146,6 +162,14 @@ function Profile() {
                                 {customer.address}
                             </p>
 
+                            <p>
+                                <strong>Aadhaar Card No.</strong>
+                                <span>:</span>
+                                {customer.aadharCardNo}
+                            </p>
+                            
+                          
+
                         </div>
 
                     </div>
@@ -160,11 +184,11 @@ function Profile() {
                         </button>
 
                         <button
-                            className="dashboard-btn"
-                            onClick={() => navigate('/customer-dashboard')}
-                        >
-                            <span>▣</span> Customer Dashboard
-                        </button>
+    className="dashboard-btn"
+    onClick={() => navigate("/customerDashBoard/" + customer.id)}
+>
+    <span>▣</span> Customer Dashboard
+</button>
 
                     </div>
 

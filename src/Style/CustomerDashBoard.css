@@ -1,0 +1,553 @@
+
+/* CUSTOMER DASHBOARD */
+
+/* Main Wrapper */
+.dashboard-page {
+    max-width: 1140px;
+    margin: 25px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    background: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Top Header - Same as SmartBank Navbar */
+.dashboard-header {
+    background: #e9f6ff;
+    padding: 18px 20px;
+    text-align: center;
+    border-bottom: 1px solid #d8eaf8;
+    animation: slideDown 0.8s ease;
+}
+
+.dashboard-header h2 {
+    color: #17466f;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Main Dashboard Section */
+.dashboard-layout {
+    display: flex;
+    min-height: 480px;
+    background: #e9f6ff;
+}
+
+/* LEFT SIDEBAR */
+.dashboard-sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    background: white;
+    padding: 25px 12px;
+    border-right: 1px solid #e5edf3;
+    animation: slideLeft 1s ease;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.sidebar-link {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 10px;
+
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+
+    color: #17466f;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar-link i {
+    font-size: 17px;
+    color: #174a7c;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: #e9f6ff;
+    color: #17466f;
+}
+
+.sidebar-link:hover {
+    transform: translateX(4px);
+}
+
+.sidebar-link:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.sidebar-link.logout-link {
+    margin-top: 8px;
+    color: #b43d3d;
+}
+
+.sidebar-link.logout-link i {
+    color: #b43d3d;
+}
+
+/* Account Selection */
+.account-selection {
+    margin-top: 25px;
+    padding: 12px 8px;
+    border-top: 1px solid #e5edf3;
+}
+
+.account-selection h6 {
+    color: #17466f;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.account-selection p {
+    color: #657582;
+    font-size: 12px;
+}
+
+.account-radio {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 6px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    color: #526778;
+    font-size: 12px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+.account-radio:hover {
+    background: #e9f6ff;
+}
+
+.account-radio input {
+    accent-color: #1769a5;
+}
+
+/* RIGHT CONTENT */
+.dashboard-content {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+    background: #e9f6ff;
+    animation: slideRight 1s ease;
+}
+
+/* Welcome Section */
+.dashboard-welcome {
+    background: white;
+    padding: 17px 20px;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px rgba(31, 83, 125, 0.09);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.dashboard-welcome h4 {
+    color: #17466f;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.welcome-user-icon {
+    color: #2476a8;
+    font-size: 22px;
+}
+
+/* Account Number and Account Type */
+.account-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.account-info-card {
+    background: white;
+    padding: 20px 17px;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px rgba(31, 83, 125, 0.09);
+    transition: 0.3s;
+    animation: slideRight 1s ease;
+}
+
+.account-info-card:hover {
+    transform: translateY(-4px);
+}
+
+.account-info-card p {
+    color: #526778;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.account-info-card h5 {
+    color: #202c36;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Current Balance */
+.balance-card {
+    background: #eaf8ed;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 18px;
+    animation: slideRight 1s ease;
+}
+
+.balance-card p {
+    color: #17466f;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.balance-card h2 {
+    color: #218348;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Quick Actions */
+.quick-actions {
+    margin-top: 28px;
+}
+
+.quick-actions h4 {
+    color: #17466f;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.quick-action-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.quick-action-buttons button {
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quick-action-buttons button i {
+    margin-right: 6px;
+}
+
+/* Same Blue Home Login Button */
+.deposit-action {
+    background: linear-gradient(to right, #1769a5, #2996d2);
+}
+
+/* Green Withdraw Button */
+.withdraw-action {
+    background: linear-gradient(to right, #159653, #27ad65);
+}
+
+.quick-action-buttons button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(23, 105, 165, 0.25);
+}
+
+/* Select Account Message */
+.select-account-message {
+    background: white;
+    border-radius: 15px;
+    padding: 55px 20px;
+    text-align: center;
+    box-shadow: 0 7px 25px rgba(31, 83, 125, 0.09);
+}
+
+.select-account-message i {
+    color: #2476a8;
+    font-size: 45px;
+}
+
+.select-account-message h4 {
+    color: #17466f;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.select-account-message p {
+    color: #657582;
+    font-size: 13px;
+}
+
+/* Animations - Same as Home Page */
+@keyframes slideDown {
+    from {
+        transform: translateY(-25px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideLeft {
+    from {
+        transform: translateX(-35px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideRight {
+    from {
+        transform: translateX(35px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .dashboard-page {
+        margin: 15px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .dashboard-sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e5edf3;
+        padding: 15px;
+    }
+
+    .sidebar-menu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .dashboard-page {
+        margin: 8px;
+        border-radius: 10px;
+    }
+
+    .dashboard-header h2 {
+        font-size: 18px;
+    }
+
+    .dashboard-content {
+        padding: 15px 12px;
+    }
+
+    .account-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-action-buttons button {
+        flex: 1;
+        width: auto;
+    }
+}
+
+
+/* ACCOUNT DROPDOWN */
+
+.account-selection {
+    margin-top: 25px;
+    padding: 15px 5px;
+    border-top: 1px solid #e5edf3;
+    position: relative;
+}
+
+.account-dropdown-btn {
+    width: 100%;
+    padding: 12px 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #e9f6ff;
+    color: #17466f;
+
+    border: 1px solid #d8eaf8;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.account-dropdown-btn:hover {
+    background: #dceeff;
+}
+
+.account-dropdown-btn span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.account-dropdown-btn i {
+    font-size: 14px;
+}
+
+/* Dropdown List */
+
+.account-dropdown-list {
+    margin-top: 8px;
+    padding: 8px;
+    background: white;
+
+    border: 1px solid #dce8f0;
+    border-radius: 9px;
+
+    box-shadow: 0 5px 15px rgba(31, 83, 125, 0.10);
+
+    animation: dropdownAppear 0.25s ease;
+}
+
+.account-dropdown-list p {
+    color: #657582;
+    font-size: 12px;
+    padding: 8px;
+    margin: 0;
+}
+
+/* Radio Options */
+
+.account-radio {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 8px;
+    border-radius: 7px;
+
+    color: #17466f;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.account-radio:hover {
+    background: #e9f6ff;
+}
+
+.account-radio input {
+    accent-color: #1769a5;
+    cursor: pointer;
+}
+
+.account-radio span {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    overflow-wrap: anywhere;
+}
+
+.account-radio small {
+    color: #657582;
+    font-size: 11px;
+}
+
+/* Dropdown Animation */
+
+@keyframes dropdownAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Sidebar Header */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 10px 22px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e5edf3;
+}
+
+.sidebar-logo {
+    width: 38px;
+    height: 38px;
+    background: #174a7c;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.sidebar-header h3 {
+    color: #17466f;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.sidebar-header p {
+    color: #8295a5;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 3px 0 0;
+} 
+

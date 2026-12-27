@@ -1,0 +1,224 @@
+
+/* Main Wrapper */
+.smartbank-wrapper {
+    width: 100%;
+    max-width: 1140px;
+    min-height: 550px;
+    margin: 25px auto;
+    background: #e9f6ff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(23, 74, 124, 0.12);
+    font-family: Arial, sans-serif;
+}
+
+/* Deposit Page */
+.deposit-page {
+    min-height: 550px;
+    padding: 45px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e9f6ff;
+}
+
+/* Deposit Card */
+.deposit-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(23, 74, 124, 0.10);
+    animation: depositAppear 0.7s ease;
+}
+
+/* Heading */
+.deposit-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.deposit-heading h2 {
+    color: #17466f;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.deposit-heading i {
+    margin-right: 10px;
+    color: #2184bd;
+}
+
+.deposit-heading p {
+    color: #71808c;
+    font-size: 14px;
+}
+
+/* Input Fields */
+.deposit-field {
+    width: 100%;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.deposit-field label {
+    color: #263b4d;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.deposit-field input {
+    width: 100%;
+    height: 50px;
+    padding: 12px 15px;
+    border: 1px solid #d5e0e8;
+    border-radius: 9px;
+    font-size: 15px;
+    color: #354b5d;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.deposit-field input:focus {
+    outline: none;
+    border-color: #2996d2;
+    box-shadow: 0 0 6px rgba(41, 150, 210, 0.2);
+}
+
+.deposit-field input[readonly] {
+    background: #f2f7fb;
+    color: #17466f;
+    font-weight: 600;
+}
+
+/* Validation */
+.deposit-validation {
+    color: #dc3545;
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+/* Deposit Button */
+.deposit-button {
+    width: 100%;
+    height: 50px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(to right, #1769a5, #2996d2);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.deposit-button:hover {
+    background: linear-gradient(to right, #10365f, #1769a5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(23, 105, 165, 0.2);
+}
+
+.deposit-button i {
+    margin-right: 9px;
+}
+
+/* Success Message */
+.deposit-success {
+    margin-top: 22px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #eaf8ed;
+    color: #236b3a;
+    text-align: center;
+    animation: depositAppear 0.4s ease;
+}
+
+.deposit-success h4 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.deposit-success h4 i {
+    margin-right: 9px;
+}
+
+.deposit-success p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.deposit-success strong {
+    margin-left: 6px;
+}
+
+/* Error Message */
+.deposit-error-message,
+.deposit-error {
+    color: #b42318;
+    background: #fff0ef;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.deposit-loading {
+    text-align: center;
+    padding: 50px;
+    color: #17466f;
+}
+
+/* Animation */
+@keyframes depositAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+
+    .smartbank-wrapper {
+        margin: 10px auto;
+        width: 96%;
+    }
+
+    .deposit-page {
+        padding: 25px 12px;
+    }
+
+    .deposit-card {
+        padding: 22px 17px;
+    }
+
+    .deposit-heading h2 {
+        font-size: 22px;
+    }
+}
+
+.back-dashboard-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #1769a5;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-dashboard-link:hover {
+    color: #10365f;
+    text-decoration: underline;
+}
