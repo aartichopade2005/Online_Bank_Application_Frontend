@@ -1,12 +1,16 @@
 import axios from 'axios';
 import React, { useEffect } from 'react'
 import { useForm } from 'react-hook-form';
-import { useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import '../Style/CreateAccount.css';
 
 function CreateAccount() {
-let { register, handleSubmit, reset } = useForm();
-
+let {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors }
+} = useForm();
     let param = useParams();
 
     async function onAccountCreate(data) {
@@ -60,7 +64,7 @@ let { register, handleSubmit, reset } = useForm();
 
                         <div className="account-form-grid">
 
-                            {/* Account Number */}
+                            {/* Account Number
                             <div className="account-field">
 
                                 <label>Account Number</label>
@@ -73,7 +77,7 @@ let { register, handleSubmit, reset } = useForm();
                                     })}
                                 />
 
-                            </div>
+                            </div> */}
 
                             {/* Account Type */}
                             <div className="account-field">
@@ -94,22 +98,31 @@ let { register, handleSubmit, reset } = useForm();
                             </div>
 
                             {/* Initial Balance */}
-                            <div className="account-field full-width">
+                            {/* Initial Balance */}
+<div className="account-field full-width">
 
-                                <label>Initial Balance (₹)</label>
+    <label>Initial Balance (₹)</label>
 
-                                <input
-                                    type="number"
-                                    placeholder="Enter initial balance"
-                                    min="0"
-                                    step="0.01"
-                                    {...register("balance", {
-                                        required: true,
-                                        min: 0
-                                    })}
-                                />
+    <input
+        type="number"
+        placeholder="Enter initial balance"
+        step="0.01"
+        {...register("balance", {
+            required: "Initial balance is required",
+            min: {
+                value: 500,
+                message: "Initial balance must be at least ₹500"
+            }
+        })}
+    />
 
-                            </div>
+    {errors.balance && (
+        <small className="field-error">
+            {errors.balance.message}
+        </small>
+    )}
+
+</div>
 
                         </div>
 
@@ -121,6 +134,10 @@ let { register, handleSubmit, reset } = useForm();
                             <i className="bi bi-plus-circle"></i>
                             Create Account
                         </button>
+
+                        <Link to={"/profile/" + param.id} className="back-profile-link">
+                        <i className="bi bi-arrow-left"></i> Back to Profile
+                        </Link>
 
                     </form>
 

@@ -1,0 +1,174 @@
+
+.update-customer-wrapper {
+    max-width: 1140px;
+    min-height: 550px;
+    margin: 25px auto;
+    background: #eaf6fd;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(23, 70, 111, 0.12);
+    font-family: Arial, sans-serif;
+    animation: pageFade 0.8s ease;
+}
+
+/* Header */
+.update-customer-header {
+    padding: 25px;
+    text-align: center;
+    color: #17466f;
+    background: #e9f6ff;
+    border-bottom: 1px solid #d5e8f5;
+    animation: slideDown 0.8s ease;
+}
+
+.update-customer-header h2 {
+    margin-bottom: 8px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.update-customer-header p {
+    color: #607d91;
+    font-size: 13px;
+}
+
+/* Content */
+.update-customer-content {
+    padding: 35px 20px;
+    animation: slideUp 0.9s ease;
+}
+
+.update-customer-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    animation: cardAppear 0.9s ease;
+}
+
+/* Input grid */
+.update-customer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.update-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.update-form-group label {
+    color: #17466f;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.update-form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbdce8;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.update-form-group input:focus {
+    border-color: #2386c4;
+    box-shadow: 0 0 7px rgba(35, 134, 196, 0.2);
+}
+
+/* Buttons */
+.update-customer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.update-save-btn,
+.update-cancel-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.update-save-btn {
+    background: linear-gradient(120deg, #174a7c, #318ac0);
+}
+
+.update-cancel-btn {
+    background: #777;
+}
+
+.update-save-btn:hover,
+.update-cancel-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes pageFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .update-customer-wrapper {
+        margin: 10px;
+    }
+
+    .update-customer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .update-customer-buttons {
+        flex-direction: column;
+    }
+
+    .update-customer-card {
+        padding: 20px;
+    }
+}

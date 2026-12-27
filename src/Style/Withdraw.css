@@ -1,0 +1,228 @@
+
+/* Main Wrapper */
+.smartbank-wrapper {
+    width: 100%;
+    max-width: 1140px;
+    min-height: 550px;
+    margin: 25px auto;
+    background: #e9f6ff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(23, 74, 124, 0.12);
+    font-family: Arial, sans-serif;
+}
+
+/* Withdraw Page */
+.withdraw-page {
+    min-height: 550px;
+    padding: 45px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e9f6ff;
+}
+
+/* Withdraw Card */
+.withdraw-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(23, 74, 124, 0.10);
+    animation: withdrawAppear 0.7s ease;
+    box-sizing: border-box;
+}
+
+/* Heading */
+.withdraw-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.withdraw-heading h2 {
+    color: #17466f;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.withdraw-heading i {
+    margin-right: 10px;
+    color: #2184bd;
+}
+
+.withdraw-heading p {
+    color: #71808c;
+    font-size: 14px;
+}
+
+/* Input Fields */
+.withdraw-field {
+    width: 100%;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.withdraw-field label {
+    color: #263b4d;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.withdraw-field input {
+    width: 100%;
+    height: 50px;
+    padding: 12px 15px;
+    border: 1px solid #d5e0e8;
+    border-radius: 9px;
+    font-size: 15px;
+    color: #354b5d;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.withdraw-field input:focus {
+    outline: none;
+    border-color: #2996d2;
+    box-shadow: 0 0 6px rgba(41, 150, 210, 0.2);
+}
+
+.withdraw-field input[readonly] {
+    background: #f2f7fb;
+    color: #17466f;
+    font-weight: 600;
+}
+
+/* Validation */
+.withdraw-validation {
+    color: #dc3545;
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+/* Withdraw Button */
+/* Withdraw Button */
+.withdraw-button {
+    width: 100%;
+    height: 50px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(to right, #1769a5, #2996d2);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.withdraw-button:hover {
+    background: linear-gradient(to right, #10365f, #1769a5);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(23, 105, 165, 0.2);
+}
+
+.withdraw-button i {
+    margin-right: 9px;
+}
+
+/* Success Message */
+.withdraw-success {
+    margin-top: 22px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #fff0ef;
+    color: #b42323;
+    text-align: center;
+    animation: withdrawAppear 0.4s ease;
+}
+
+.withdraw-success h4 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.withdraw-success h4 i {
+    margin-right: 9px;
+}
+
+.withdraw-success p {
+    margin: 0;
+    font-size: 15px;
+    color: #263b4d;
+}
+
+.withdraw-success strong {
+    margin-left: 6px;
+}
+
+/* Error Message */
+.withdraw-error-message,
+.withdraw-error {
+    color: #b42318;
+    background: #fff0ef;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.withdraw-loading {
+    text-align: center;
+    padding: 50px;
+    color: #17466f;
+}
+
+/* Animation */
+@keyframes withdrawAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+
+    .smartbank-wrapper {
+        margin: 10px auto;
+        width: 96%;
+    }
+
+    .withdraw-page {
+        padding: 25px 12px;
+    }
+
+    .withdraw-card {
+        padding: 22px 17px;
+    }
+
+    .withdraw-heading h2 {
+        font-size: 22px;
+    }
+}
+
+
+.back-dashboard-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #1769a5;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-dashboard-link:hover {
+    color: #10365f;
+    text-decoration: underline;
+}
